@@ -289,8 +289,8 @@ Display the final report:
 - `verify-<name>`: <패턴> 커버
 
 ### 업데이트된 연관 파일:
-- `manage-skills/SKILL.md`: 등록된 검증 스킬 테이블 업데이트
-- `verify-implementation/SKILL.md`: 실행 대상 스킬 테이블 업데이트
+- `manage-skills/SKILL.md`: Registered Verification Skills 테이블 업데이트
+- `verify-implementation/SKILL.md`: Target Skills 테이블 업데이트
 - `CLAUDE.md`: Skills 테이블 업데이트
 
 ### 영향없는 스킬: Z개

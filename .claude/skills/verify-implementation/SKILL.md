@@ -220,6 +220,13 @@ When fixes have been applied, re-run only the skills that had issues and compare
 
 ---
 
+## Related Files
+
+| File | Purpose |
+|------|---------|
+| `.claude/skills/manage-skills/SKILL.md` | Skill maintenance (manages the Target Skills list in this file) |
+| `CLAUDE.md` | Project instructions |
+
 ## Exceptions
 
 The following are **not problems**:
@@ -228,10 +235,3 @@ The following are **not problems**:
 2. **Skill's own exceptions** — Patterns defined in each verify skill's Exceptions section are not reported as issues
 3. **verify-implementation itself** — Does not include itself in the Target Skills list
 4. **manage-skills** — Not included in target list since it does not start with `verify-`
-
-## Related Files
-
-| File | Purpose |
-|------|---------|
-| `.claude/skills/manage-skills/SKILL.md` | Skill maintenance (manages the Target Skills list in this file) |
-| `CLAUDE.md` | Project instructions |
